@@ -4,29 +4,29 @@ A beautiful and intuitive habit tracking app built with SwiftUI that helps users
 
 ## Features
 
-### 🎯 Core Functionality
+### Core Functionality
 - **Habit Creation**: Create custom habits with titles, descriptions, and goals
 - **Visual Tracking**: Beautiful progress bars and streak counters
 - **Daily Completion**: Simple tap-to-complete interface
 - **Data Persistence**: All data saved locally using UserDefaults
 
-### 🔥 Streak Logic
+### Streak Logic
 - **Current Streak**: Tracks consecutive days of completion
 - **Longest Streak**: Records your best performance
 - **Smart Calculation**: Handles missed days and restarts appropriately
 
-### 📊 Progress Visualization
+### Progress Visualization
 - **Animated Progress Bars**: Smooth animations showing completion percentage
 - **Calendar Heatmap**: Visual representation of daily activity
 - **Statistics Cards**: Key metrics at a glance
 - **Color-coded Habits**: Custom colors for easy identification
 
-### 🔔 Push Notifications
+### Push Notifications
 - **Daily Reminders**: Set custom reminder times
 - **Permission Handling**: Proper notification authorization
 - **Smart Scheduling**: Automatic notification management
 
-### ✨ Custom Animations
+### Custom Animations
 - **Spring Animations**: Smooth, natural feeling interactions
 - **Celebration Effects**: Particle animations for completed habits
 - **Pulsing Elements**: Visual feedback for important actions
